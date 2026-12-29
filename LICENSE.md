@@ -1,6 +1,6 @@
 # ライセンス
 
-JKCAD YK版は、川俣 純 氏作「JKCAD V5.40」（https://github.com/jkawamata/JKCAD）を、山﨑恭平（上越教育大学）が2026年12月29日に改変したものです。
+JKCAD YK版（YK1.1）は、川俣 純 氏作「JKCAD V5.40」（https://github.com/jkawamata/JKCAD）を、山﨑恭平（上越教育大学）が2026年12月30日に改変したものです。
 
 原版・改変部分とも、Creative Commons 表示 4.0 国際（CC BY 4.0）で提供します。
 
