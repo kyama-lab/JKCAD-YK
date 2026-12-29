@@ -1,0 +1,957 @@
+--- a/JK_CAD.html
++++ b/JK_CAD.html
+@@ -2,3 +2,3 @@
+ <meta http-equiv="Content-Security-Policy" content="default-src 'none'; worker-src blob:; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+-<title>JKCAD V5.40</title>
++<title>JKCAD V5.40 YK版</title>
+ <link rel="icon" type="image/png" sizes="128x128" href="data:image/png;base64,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">
+@@ -179,2 +179,10 @@
+ footer span:not(:empty){background:#f9fcfdeb;border-radius:5px;padding:1px 5px}
++#snapUnit{flex:none;display:flex;align-items:center;pointer-events:auto;font:600 12px/18px system-ui;color:#496171;background:#fff;border:1px solid #9dbcc8;border-radius:6px;overflow:hidden}
++#snapUnit b{padding:3px 8px;background:#eff6f8;font-weight:600}
++#snapUnit button{font:inherit;min-width:36px;padding:3px 9px;border:0;border-left:1px solid #c9dae1;border-radius:0;background:#fff;color:#284e60;white-space:nowrap;cursor:pointer}
++#snapUnit button:hover{background:#e5f6f4}
++#snapUnit button[aria-pressed=true]{background:#08777a;color:#fff}
++#snapUnit button:focus-visible{outline:2px solid #e07b00;outline-offset:-2px}
++@media(pointer:coarse){#snapUnit button,#snapUnit b{padding-top:9px;padding-bottom:9px}}
++.edgeView #snapUnit{opacity:.4;pointer-events:none}
+ #planeOrigin{font:12px system-ui;color:#345b71;flex:none;max-width:100%;overflow-wrap:anywhere}
+@@ -262,2 +270,7 @@
+ #feature.edges::backdrop{background:transparent}
++#feature.edges[open]{z-index:60;background:white}
++#edgeViewHint{display:block;width:100%;text-align:left;color:#456479;font-size:12px;line-height:1.5}
++#edgeViewHint[hidden]{display:none}
++.edgeView #view{touch-action:none}
++.edgeView :is(#commands,#leftDock,#bodyList,#selector,#historyBar,#sectionToggle,#moveBodyTool,#perspective,#collisionToggle,#mast,.viewPair #single,.viewPair #four){opacity:.4;pointer-events:none}
+ #featureError{color:#a24017;font-size:13px;max-width:245px}
+@@ -897,2 +910,9 @@
+ #edgePlaneAngle{margin-left:auto}
++#planeOffsetRow label{display:flex;align-items:center;gap:4px;font-weight:600}
++#planeOffset{margin-left:auto;width:72px;text-align:right;padding:4px;border:1px solid #94c6ca;border-radius:5px}
++#moveBodyTool{display:none}
++#aboutButton{position:relative;overflow:visible}
++#aboutButton::after{content:"YK版";position:absolute;left:0;top:100%;font:700 11px/1.3 system-ui;color:#9a4a06;background:#fff3e0;border:1px solid #e6b978;border-radius:5px;padding:0 5px;white-space:nowrap}
++#controls #moveBodyTool{display:grid;width:var(--panel-width);height:40px;grid-template-columns:32px auto;gap:5px;align-items:center;font-size:13px;font-weight:700}
++#controls.small #moveBodyTool{width:var(--panel-width);height:35px;grid-template-columns:22px auto;gap:3px;font-size:11.5px;white-space:nowrap}
+ #sectionFields{display:grid;grid-template-columns:38px minmax(0,1fr) minmax(0,1fr);align-items:center;text-align:center;gap:4px}
+@@ -911,2 +931,3 @@
+ <button type="button" id="sectionToggle" aria-label="追加平面を表示" aria-pressed="false" aria-controls="sectionPanel"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M8 11 18 5 28 11V25L18 31 8 25Z" fill="#b6e2de"/><path d="M8 11 18 17 28 11M18 17V31"/><path d="M2 18 22 10 34 17 14 25Z" fill="#ffcf83" fill-opacity=".85" stroke="#ac5409"/><path d="M9 17 18 22 28 17" stroke-dasharray="3 2"/></svg>追加平面</button>
++<button type="button" id="moveBodyTool" aria-label="ボディ移動" aria-pressed="false" title="ボディ移動　選んだボディを移動・回転。選んでいないときは、押してからボディをクリックします。"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 14 18 11 24 14V21L18 24 12 21Z" fill="#b6e2de"/><path d="M12 14 18 17 24 14M18 17V24M18 8V2M15 5 18 2 21 5M18 27V34M15 31 18 34 21 31M9 18H2M5 15 2 18 5 21M27 18H34M31 15 34 18 31 21"/></svg>ボディ移動</button>
+ <div id="sectionPanel" role="dialog" aria-labelledby="sectionTitle" hidden>
+@@ -916,5 +937,6 @@
+ <div id="edgePlane" hidden>
+-<label>辺を軸に回転<input id="edgePlaneAngle" type="number" min="-180" max="180" step="any" required>°</label>
++<label><span id="edgePlaneLabel">辺を軸に回転</span><input id="edgePlaneAngle" type="number" min="-180" max="180" step="any" required>°</label>
+ <input id="edgePlaneSlider" type="range" min="-180" max="180" step="5" aria-label="選択辺を軸に回転（度）">
+ </div>
++<div id="planeOffsetRow"><label title="平面に垂直な方向へ平行移動します。マイナスで反対側へ動きます。">オフセット<input id="planeOffset" type="number" min="-100000" max="100000" step="any" value="0" required>mm</label></div>
+ <div class="row" id="restoreEdgePlane" hidden><button type="button" id="useEdgePlane">選択した基準に戻す</button></div>
+@@ -1041,2 +1063,3 @@
+  #planeStatus{order:2}
++ #snapUnit{order:3}
+  #status{max-width:100%;font-size:12px}
+@@ -1107,3 +1130,3 @@
+ <small class="rangeScale"><span>0.1</span><span id="featureStep">0.1 mm刻み</span><span id="featureMax">10 mm</span></small>
+-</section><label id="pocketOption" hidden><input type="checkbox" id="pocketWide"> くぼみの縦の角を半径の2倍にする</label><span id="featureError" role="alert"></span><div><button type="button" id="dismiss">キャンセル</button><button id="applyFeature" aria-keyshortcuts="Enter"></button></div></form></dialog>
++</section><label id="pocketOption" hidden><input type="checkbox" id="pocketWide"> くぼみの縦の角を半径の2倍にする</label><span id="featureError" role="alert"></span><small id="edgeViewHint" hidden>視点：ドラッグで回転　右ドラッグで移動<br>ホイールで拡大・縮小</small><div><button type="button" id="dismiss">キャンセル</button><button id="applyFeature" aria-keyshortcuts="Enter"></button></div></form></dialog>
+ <style>
+@@ -1318,3 +1341,3 @@
+ <dialog id="aboutCAD" aria-labelledby="aboutTitle" aria-describedby="aboutIntro">
+- <div class="aboutHeading"><h2 id="aboutTitle">JKCADについて</h2><span>V5.40</span></div>
++ <div class="aboutHeading"><h2 id="aboutTitle">JKCADについて</h2><span>V5.40 YK版</span></div>
+  <div class="aboutContent">
+@@ -1363,2 +1386,5 @@
+    </details>
++   <h3>YK版（改変版）について</h3>
++   <p>川俣 純 氏作「JKCAD V5.40」（<a href="https://github.com/jkawamata/JKCAD" target="_blank" rel="noopener noreferrer">https://github.com/jkawamata/JKCAD</a>）を改変したものです。改変者：山﨑恭平（上越教育大学）。原作者の公認を受けたものではありません。無保証で提供します。</p>
++   <p>変更点（2026年12月29日）：①追加平面のオフセット、②選んだ平らな面を基準にした追加平面、③円柱に接する追加平面、④「ボディ移動」ボタン、⑤円柱と横穴の交線、円柱を切り欠いた縁（直線・円弧）の面取りとフィレット、⑥面取り・フィレット中の視点操作、⑦スケッチのクリップ単位の切り替え、⑧原版の自動保存を上書きしないよう、保存場所を別途設定。動作が変わる点：スケッチの点は、拡大率で変わる方眼ではなく、選んだクリップ単位（初期値1 mm）にそろいます。面を選んで「追加平面」を押すと、平面はその面の位置に出ます。改変には生成AI（Claude）を利用しました。</p>
+    <h3>JKCADのライセンス</h3>
+@@ -1435,2 +1461,3 @@
+ <span id="planeOrigin"></span><span id="status"></span><span id="planeStatus" role="status" aria-atomic="true"></span>
++<div id="snapUnit" role="group" aria-label="スケッチのクリップ単位" title="スケッチで点をそろえる間隔。端点・交点などへの吸着はどの設定でも働きます。"><b>クリップ</b><button type="button" data-snap="0.1">0.1</button><button type="button" data-snap="1">1</button><button type="button" data-snap="5">5 mm</button><button type="button" data-snap="0">なし</button></div>
+ </footer>
+@@ -1556,2 +1583,70 @@
+ window.addEventListener('keydown',dismissDrawHint,true);
++// YK: the edge panel stays open while the camera moves. Everything that could
++// change the model is held back until the operation is applied or cancelled.
++const edgeView={open:false,pointers:new Map(),pivot:null};
++function edgeViewAllows(target){
++ return !!target.closest?.('#feature,#cubeDock,#iso,#fit,#zoomIn,#zoomOut')
++}
++function openEdgeView(){
++ const dlg=$('feature'),points=bevelAnchor.points;
++ edgeView.open=true;edgeView.pivot=bounds(points).mid;edgeView.pointers.clear();
++ document.body.classList.add('edgeView');$('edgeViewHint').hidden=false;
++ dlg.addEventListener('close',()=>{
++  edgeView.open=false;edgeView.pointers.clear();
++  document.body.classList.remove('edgeView');$('edgeViewHint').hidden=true;
++  $('view').style.cursor='default'
++ },{once:true});
++ dlg.show()
++}
++// Turn about the selected edge, so that it does not drift out of sight.
++function orbitEdgeView(dx,dy,pane){
++ const place=()=>(pane?inPane(pane,()=>project(edgeView.pivot)):project(edgeView.pivot)).slice(0,2);
++ const before=place();
++ yaw+=dx*.008;pitch=Math.max(-Math.PI/2,Math.min(Math.PI/2,pitch+dy*.008));
++ if(pane)[pane.a,pane.b]=[yaw,pitch];
++ const after=place();
++ panX+=before[0]-after[0];panY+=before[1]-after[1];draw()
++}
++for(const type of ['pointerdown','pointermove','pointerup','pointercancel','mousedown','mouseup','click','dblclick','contextmenu','touchstart'])window.addEventListener(type,e=>{
++ if(!edgeView.open||edgeViewAllows(e.target))return;
++ const active=edgeView.pointers.get(e.pointerId);
++ e.stopImmediatePropagation();
++ if(e.cancelable)e.preventDefault();
++ if(type==='pointerdown'){
++  if(e.target!==$('view')||anim||e.pointerType==='mouse'&&![0,1,2].includes(e.button))return;
++  const [x,y]=point(e),pane=four?paneAt(x,y):null;
++  if(four&&!pane)return;
++  edgeView.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,pan:e.button>0||e.shiftKey||!!pane&&pane.i!==1,pane:pane?.i});
++  try{$('view').setPointerCapture(e.pointerId)}catch{}
++  $('view').style.cursor='grabbing'
++ }else if(active&&type==='pointermove'){
++  if(anim)return;
++  const dx=e.clientX-active.x,dy=e.clientY-active.y,all=[...edgeView.pointers.values()];
++  if(all.length>1){
++   // Two fingers pan and pinch. Each finger contributes half of the motion.
++   const other=all.find(p=>p!==active),spread=()=>Math.hypot(active.x-other.x,active.y-other.y),before=spread();
++   active.x=e.clientX;active.y=e.clientY;
++   panX+=dx/2;panY+=dy/2;
++   const after=spread();
++   if(before>20&&after>20)setZoom(zoom*after/before,point({clientX:(active.x+other.x)/2,clientY:(active.y+other.y)/2}));
++   else draw();
++   return
++  }
++  active.x=e.clientX;active.y=e.clientY;
++  if(active.pan){panX+=dx;panY+=dy;draw()}
++  else orbitEdgeView(dx,dy,four?panes[active.pane]:null)
++ }else if(type==='pointerup'||type==='pointercancel'){
++  edgeView.pointers.delete(e.pointerId);
++  if(!edgeView.pointers.size)$('view').style.cursor='grab'
++ }else if(type==='pointermove')$('view').style.cursor='grab'
++},{capture:true,passive:false});
++window.addEventListener('keydown',e=>{
++ if(!edgeView.open||e.isComposing)return;
++ const inside=!!e.target.closest?.('#feature');
++ if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();$('feature').close();return}
++ if(inside||e.key==='Tab')return;
++ e.stopImmediatePropagation();
++ if(e.key==='Enter'){e.preventDefault();if(!e.repeat&&!$('applyFeature').disabled)$('featureForm').requestSubmit()}
++ else if(!(e.ctrlKey||e.metaKey)||/^[zysop]$/i.test(e.key))e.preventDefault()
++},true);
+ function processing(name,work,preview=null){
+@@ -1948,3 +2043,3 @@
+   const free=gridBypass();
+-  const msg=trimming?'図形の一部を削除中':free?'方眼解除中':'スペースで方眼解除';
++  const msg=trimming?'図形の一部を削除中':!snapUnit?'クリップなし':free?'方眼解除中':'スペースで方眼解除';
+   ctx.font='650 12px system-ui';
+@@ -2750,3 +2845,3 @@
+   const target=sketchStartPlane();
+-  kind=!target||target===plane?'none':selectedPlane()?'picked':'section'
++  kind=!target||target===plane?'none':target===selectedPlane()?'picked':'section'
+  }
+@@ -5880,3 +5975,6 @@
+  const selected=selectedPlane();
+- if(selected)return selected;
++ // Once the plane has left its reference face, sketch on the plane that is shown.
++ const away=selected&&sectionVisible()&&sectionGuide?.refs?.[0]===selected&&
++  (Math.abs(dp(sectionFrame.n,selected.n))<1-1e-10||Math.abs(dp(sub(sectionFrame.o,selected.o),selected.n))>eps);
++ if(selected&&!away)return selected;
+  if(sectionVisible())return $('sectionSketch').disabled?null:sectionFrame;
+@@ -6513,3 +6611,3 @@
+  sketchButton.setAttribute('aria-label',statusLabel+'　'+label);
+- sketchButton.dataset.hint=sk?label+'（確定した図形は残ります）':!target?'追加平面の入力値を確認してください':!canStart?'平面を1つ選ぶか、選択を解除してください':label+(onFace?'（選択した面）':onSection?'（追加平面）':'（グランド）');
++ sketchButton.dataset.hint=sk?label+'（確定した図形は残ります）':!target?'追加平面の入力値を確認してください':!canStart?'平面を1つ選ぶか、選択を解除してください':label+(onFace&&!onSection?'（選択した面）':onSection?'（追加平面）':'（グランド）');
+  sketchButton.dataset.hint=statusLabel+'　｜　'+sketchButton.dataset.hint;
+@@ -6749,3 +6847,4 @@
+  dlg.classList.toggle('touchSlider',touch);
+- $('dismiss').onclick=()=>dlg.close();dlg.showModal();
++ $('dismiss').onclick=()=>dlg.close();
++ if(stage==='body'&&bevelAnchor&&dlg.classList.contains('edges'))openEdgeView();else dlg.showModal();
+  if(touch)$('featureTitle').focus({preventScroll:true});
+@@ -7981,2 +8080,490 @@
+ }
++// YK: the seam where a bore leaves through a convex cylinder. The hole wall
++// and the outer wall are developed separately, so the setback follows both.
++function crossSeam(edge){
++ const pair=edge.segments[0].faces.map(f=>f.cylinder);
++ if(pair.length!==2||!pair[0]||!pair[1]||pair[0]===pair[1])return null;
++ const side=f=>Math.sign(dp(f.n,sub(f.o,f.cylinder.o)));
++ const signs=pair.map(c=>side(edge.segments[0].faces.find(f=>f.cylinder===c)));
++ if(signs[0]===signs[1])return null;
++ return edge.segments.every(s=>s.faces.length===2&&pair.every((c,i)=>s.faces.some(f=>f.cylinder===c&&side(f)===signs[i])))?{pair,signs}:null
++}
++function bevelCrossSeam(parts,edge,width){
++ return settleSeam([[0,2e-3],[0,8e-3],[0,5e-4],[7e-4,2e-3],[-9e-4,2e-3],[8e-4,8e-3]],width,(w,tiny)=>cutCrossSeam(parts,edge,w,tiny))
++}
++// Rare coincidences of facet joints can leave a hairline gap or a doubled
++// edge. Nudge the size by less than a micrometer before giving up.
++function settleSeam(tries,width,build){
++ let failure,usable;
++ for(const [nudge,tiny] of tries){
++  if(width+nudge<=0)continue;
++  try{
++   const result=build(width+nudge,tiny);
++   try{checkCutBoundary(result);return result}
++   catch(err){if(err.constructor!==Error)throw err;usable??=result}
++  }catch(err){if(err.constructor!==Error)throw err;failure??=err;if(!err.gap)throw err}
++ }
++ if(usable)return usable;
++ throw failure
++}
++function cutCrossSeam(parts,edge,width,tiny){
++ const invalid='交線の面取りが隣の縁に届くか、面が重なります。幅を小さくしてください。';
++ const {pair,signs}=crossSeam(edge);
++ const {faces:[f0,g0]}=edge.segments[0];
++ if(isReentrantEdge(parts,edge,f0,g0))throw Error('内側にくぼんだ交線は面取りできません。');
++ const nodes=new Map(),borders=[];
++ const key=p=>p.map(x=>Math.round(x*1e6)).join(',');
++ function node(v){
++  const k=key(v);
++  if(!nodes.has(k))nodes.set(k,{v,links:[]});
++  return nodes.get(k)
++ }
++ partEdges(parts,(a,b,f,g)=>{
++  if(!g||f.cylinder===g.cylinder)return;
++  const own=pair.includes(f.cylinder)&&pair.includes(g.cylinder)&&edge.segments.some(s=>{
++   if(!s.faces.includes(f)||!s.faces.includes(g))return false;
++   const [u,v]=s.ends.map(o=>o.v),d=sub(v,u),p=sub(mul(add(a,b),.5),u);
++   return dp(p,d)>=-eps&&dp(sub(p,d),d)<=eps&&len(vec(p,unit(d)))<eps*10
++  });
++  if(!own){if(pair.includes(f.cylinder)||pair.includes(g.cylinder))borders.push([a,b]);return}
++  const u=node(a),v=node(b);
++  if(u!==v){u.links.push(v);v.links.push(u)}
++ });
++ const start=[...nodes.values()].find(p=>p.links.length===1)||nodes.values().next().value;
++ if(!start)throw Error(invalid);
++ let prev,at=start;
++ const path=[];
++ do{
++  if(at.used||at.links.length>2)throw Error(invalid);
++  at.used=true;path.push(at.v);
++  [prev,at]=[at,at.links.find(v=>v!==prev)]
++ }while(at&&at!==start);
++ if(nodes.size!==path.length)throw Error(invalid);
++ const closed=at===start;
++ if(closed)path.push(start.v);
++ const pts=[];
++ for(const [k,p] of path.entries()){
++  // Facet joints of the two walls can fall almost together. Such a short
++  // piece has no reliable direction, so let its neighbors cover it.
++  if(pts.length&&len(sub(p,pts.at(-1)))<tiny){
++   if(k<path.length-1)continue;
++   if(pts.length>1)pts.pop()
++  }
++  if(pts.length>1&&dp(unit(sub(p,pts.at(-1))),unit(sub(pts.at(-1),pts.at(-2))))>1-1e-12)pts.pop();
++  pts.push(p)
++ }
++ const mix=(a,b,t)=>add(a,mul(sub(b,a),t));
++ if(pts.length===2)pts.splice(1,0,mix(pts[0],pts[1],.5));
++ const along=[0];
++ for(let i=1;i<pts.length;i++)along.push(along.at(-1)+len(sub(pts[i],pts[i-1])));
++ if(along.at(-1)<2*width||width>=Math.min(...pair.map(c=>c.radius)))throw Error(invalid);
++ const walls=pair.map((c,k)=>{
++  const count=c.normals.length,step=2*Math.PI/count,span=2*c.radius*Math.sin(step/2);
++  const first=c.normals[0],up=unit(vec(c.axis,first)),facet=i=>c.normals[(i%count+count)%count],masks=new Map();
++  // Outward normal of the solid. It points toward the axis inside a hole.
++  const normal=p=>{const d=sub(p,c.o);return mul(unit(sub(d,mul(c.axis,dp(c.axis,d)))),signs[k])};
++  function develop(p,last){
++   const d=sub(p,c.o);
++   let i=Math.round(Math.atan2(dp(d,up),dp(d,first))/step);
++   if(last)i+=count*Math.round((last[0]/span-i)/count);
++   return [i*span+dp(d,vec(c.axis,facet(i))),dp(d,c.axis)]
++  }
++  function world([x,y],i=Math.round(x/span)){
++   const n=facet(i);
++   return add(add(c.o,mul(c.axis,y)),add(mul(n,c.radius*c.cos),mul(vec(c.axis,n),x-i*span)))
++  }
++  function mask(a,b,d){
++   const area=cross(a,b,d);
++   if(Math.abs(area)<eps*eps)return;
++   const lo=Math.floor(Math.min(a[0],b[0],d[0])/span+.5),hi=Math.floor(Math.max(a[0],b[0],d[0])/span+.5);
++   for(let i=lo;i<=hi;i++){
++    const n=facet(i);
++    if(!masks.has(n))masks.set(n,[]);
++    masks.get(n).push({face:{n},v:(area>0?[a,b,d]:[a,d,b]).map(p=>world(p,i))})
++   }
++  }
++  return {c,span,sign:signs[k],normal,develop,world,mask,masks}
++ });
++ const rows=[];
++ for(let i=0;i<pts.length;i++){
++  const p=pts[i],normals=walls.map(w=>w.normal(p)),cos=dp(...normals);
++  if(Math.abs(cos)>.995)throw Error(invalid);
++  let w=closed?width:Math.min(width,along[i]*.2,(along.at(-1)-along[i])*.2);
++  for(const [l,h] of borders){
++   const d=sub(h,l),t=Math.max(0,Math.min(1,dp(sub(p,l),d)/dp(d,d))),gap=len(sub(p,mix(l,h,t)));
++   if(closed){if(gap<=width*1.02)throw Error(invalid)}
++   else w=Math.min(w,.85*gap)
++  }
++  rows.push(walls.map((wall,k)=>{
++   // Each wall continues to the inner side of the other one.
++   const n=normals[k],m=normals[1-k],dir=unit(sub(mul(n,cos),m)),axis=wall.c.axis;
++   const radial=mul(n,wall.sign),base=wall.develop(p,rows.at(-1)?.[k].base);
++   const along=[dp(dir,vec(axis,radial)),dp(dir,axis)],tip=add(base,mul(along,w));
++   // Put a point that nearly touches a facet joint exactly on it.
++   const joint=(Math.floor(tip[0]/wall.span)+.5)*wall.span;
++   if(Math.abs(tip[0]-joint)<tiny/2)tip[0]=joint;
++   // Reach a little past the seam, where this wall has already ended.
++   return {base,edge:sub(base,mul(along,Math.min(.05,wall.c.radius*.01))),tip}
++  }))
++ }
++ // A tight curve must not fold the offset line back over itself.
++ for(let i=1;i<rows.length;i++)for(const k of [0,1]){
++  const l=rows[i-1][k],h=rows[i][k];
++  if(dp(sub(h.tip,l.tip),sub(h.base,l.base))<=0)throw Error(invalid)
++ }
++ const owner=f0.owner,band={},extra=[];
++ function triangle(p,q,r,normal){
++  let n=vec(sub(q,p),sub(r,p));
++  if(len(n)<eps*eps)return;
++  if(dp(n,normal)<0){n=mul(n,-1);[q,r]=[r,q]}
++  extra.push({face:{...frame(unit(n),p),owner,round:true,band},v:[p,q,r]})
++ }
++ let last;
++ for(let i=1;i<rows.length;i++){
++  const cuts=[],size=len(sub(pts[i],pts[i-1]));
++  for(const [k,wall] of walls.entries()){
++   const l=rows[i-1][k],h=rows[i][k];
++   wall.mask(l.edge,h.edge,h.tip);wall.mask(l.edge,h.tip,l.tip);
++   const x=l.tip[0]/wall.span,y=h.tip[0]/wall.span;
++   for(let z=Math.floor(Math.min(x,y)+.5)+.5;z<Math.max(x,y);z++){
++    const t=(z-x)/(y-x);
++    if(t>eps&&t<1-eps)cuts.push({t,k})
++   }
++  }
++  // Both walls may cross a joint at almost the same place. Use one row there,
++  // while each side keeps the exact position of its own joint.
++  const steps=i===1?[[0,0]]:[];
++  let open=null;
++  for(const {t,k} of cuts.sort((x,y)=>x.t-y.t)){
++   if(open&&open.k!==k&&(t-open.t)*size<tiny){steps.at(-1)[k]=t;open=null}
++   else{steps.push([t,t]);open={t,k}}
++  }
++  steps.push([1,1]);
++  for(const at of steps){
++   const p=mix(pts[i-1],pts[i],(at[0]+at[1])/2);
++   const row=walls.map((wall,k)=>wall.world(mix(rows[i-1][k].tip,rows[i][k].tip,at[k])));
++   const normal=walls.map(wall=>wall.normal(p)).reduce(add);
++   if(last){triangle(last[0],last[1],row[0],normal);triangle(row[0],last[1],row[1],normal)}
++   last=row
++  }
++ }
++ const out=[];
++ for(const patch of parts){
++  const wall=walls.find(w=>w.c===patch.face.cylinder);
++  const masks=wall&&wall.masks.get(wall.c.normals.find(n=>dp(n,patch.face.n)*wall.sign>1-1e-9));
++  if(!masks){out.push(patch);continue}
++  let pieces=[patch];
++  for(const mask of masks)pieces=pieces.flatMap(p=>outsideContact(p,mask));
++  out.push(...pieces)
++ }
++ for(const patch of extra)out.push(patch);
++ try{checkBevelBoundary(out,invalid)}catch(err){err.gap=true;throw err}
++ return out
++}
++// YK: roll a ball inside the solid, against the hole and the outer wall.
++// Its center follows the hole widened by r and the outer wall narrowed by r.
++// Both offsets are linear on each facet, so the two contact lines close exactly.
++function rollCrossSeam(parts,edge,r){
++ return settleSeam([0,6e-4,-7e-4,9e-4,-3e-4].map(n=>[n]),r,w=>cutRollSeam(parts,edge,w))
++}
++function cutRollSeam(parts,edge,r){
++ const invalid='交線が途中で切れるか、丸みが他の面に届きます。半径を小さくしてください。';
++ const {pair,signs}=crossSeam(edge),hole=pair[signs.indexOf(-1)],outer=pair[signs.indexOf(1)];
++ const {faces:[f0,g0]}=edge.segments[0];
++ if(isReentrantEdge(parts,edge,f0,g0))throw Error('内側にくぼんだ交線はフィレットにできません。');
++ if(r>=outer.radius)throw Error(invalid);
++ const radial=(c,p)=>{const d=sub(p,c.o);return sub(d,mul(c.axis,dp(d,c.axis)))};
++ const branch=p=>dp(radial(outer,p),hole.axis),side=Math.sign(branch(edge.segments[0].ends[0].v));
++ const degree=new Map();
++ for(const s of edge.segments)for(const node of s.ends){
++  if(branch(node.v)*side<=eps)throw Error(invalid);
++  if(s.ends[0]!==s.ends[1])degree.set(node,(degree.get(node)||0)+1)
++ }
++ if(!side||[...degree.values()].some(n=>n!==2))throw Error(invalid);
++ // Express the offset of the other cylinder on the contact surface of c.
++ function planes(c,shift,other,reach){
++  return other.normals.map(normal=>{
++   const transverse=sub(normal,mul(c.axis,dp(normal,c.axis))),d=add(normal,mul(transverse,shift/c.radius));
++   return {n:unit(d),o:add(c.o,mul(d,(reach*other.cos+dp(normal,sub(other.o,c.o)))/dp(d,d)))}
++  })
++ }
++ const onOuter=planes(outer,-r,hole,hole.radius+r),onHole=planes(hole,r,outer,outer.radius-r);
++ const middle=(()=>{const n=sub(hole.axis,mul(outer.axis,dp(hole.axis,outer.axis)));return {n:mul(unit(n),side),o:outer.o}})();
++ const out=[];
++ // Split a patch into the part within all planes and the pieces beyond them.
++ function carve(patch,cuts){
++  let rest=patch;const beyond=[];
++  for(const plane of cuts){
++   const d=rest.v.map(p=>dp(plane.n,sub(p,plane.o)));
++   if(d.every(x=>x<=eps))continue;
++   if(d.every(x=>x>=-eps)){beyond.push(rest);rest=null;break}
++   const [front,back]=split(rest,plane);
++   if(front)beyond.push(front);
++   rest=back;if(!rest)break
++  }
++  return {rest,beyond}
++ }
++ for(const patch of parts){
++  const c=patch.face.cylinder;
++  if(c!==hole&&c!==outer||patch.v.every(p=>side*branch(p)<=eps)){out.push(patch);continue}
++  if(c===outer){
++   const {rest,beyond}=carve(patch,onOuter);
++   if(!rest){out.push(patch);continue}
++   if(rest.v.some(p=>side*branch(p)<=eps))throw Error(invalid);
++   out.push(...beyond);continue
++  }
++  // A hole wall usually reaches both mouths. Trim only the selected side.
++  if(!carve(patch,onHole).beyond.length){out.push(patch);continue}
++  const [near,far]=split(patch,middle);
++  if(far)out.push(far);
++  if(!near)continue;
++  const {rest}=carve(near,onHole);
++  if(rest)out.push(rest)
++ }
++ const rail=[];
++ partEdges(out,(a,b,f,g)=>{if(!g&&f.cylinder===hole)rail.push([a,b])});
++ if(rail.length<4)throw Error(invalid);
++ const owner=f0.owner,band={},steps=12;
++ function row(p){
++  const center=add(p,mul(radial(hole,p),r/hole.radius)),a=sub(p,center),b=mul(radial(outer,center),r/(outer.radius-r));
++  if(side*branch(center)<=eps||Math.abs(len(b)-r)>r*(1-outer.cos)+eps*10)throw Error(invalid);
++  const start=unit(a),end=unit(b),angle=Math.acos(Math.max(-1,Math.min(1,dp(start,end)))),sin=Math.sin(angle);
++  if(sin<1e-3)throw Error(invalid);
++  return {center,curve:Array.from({length:steps+1},(_,i)=>{
++   if(!i)return p;
++   if(i===steps)return add(center,b);
++   const t=angle*i/steps;
++   return add(center,mul(add(mul(start,Math.sin(angle-t)),mul(end,Math.sin(t))),r/sin))
++  })}
++ }
++ function triangle(a,b,c,center){
++  let n=vec(sub(b,a),sub(c,a));
++  if(len(n)<eps*eps)return;
++  if(dp(n,sub(a,center))<0){n=mul(n,-1);[b,c]=[c,b]}
++  out.push({v:[a,b,c],face:{...frame(unit(n),a),owner,round:true,fillet:true,band}})
++ }
++ for(const [p,q] of rail){
++  const a=row(p),b=row(q);
++  for(let i=0;i<steps;i++){
++   triangle(a.curve[i],b.curve[i],a.curve[i+1],a.center);
++   triangle(b.curve[i+1],a.curve[i+1],b.curve[i],b.center)
++  }
++ }
++ try{checkBevelBoundary(out,invalid)}catch(err){err.gap=true;throw err}
++ return out
++}
++// YK: a flat cut through a convex cylinder leaves a straight edge when the
++// plane is parallel to the axis, or an open arc when it is perpendicular.
++function samePlane(face){
++ return f=>f===face||!f.round&&f.owner===face.owner&&dp(f.n,face.n)>1-1e-9&&Math.abs(dp(sub(f.o,face.o),face.n))<1e-5
++}
++function notchEdge(edge){
++ const pair=edge.segments[0].faces,flat=pair.find(f=>!f.round),wall=pair.find(f=>f.cylinder);
++ if(pair.length!==2||!flat||!wall||flat.owner!==wall.owner)return null;
++ const c=wall.cylinder,slope=Math.abs(dp(flat.n,c.axis)),level=samePlane(flat);
++ if(slope>eps&&slope<1-eps||dp(wall.n,sub(wall.o,c.o))<=0)return null;
++ if(!edge.segments.every(s=>s.faces.length===2&&s.faces.some(level)&&s.faces.some(f=>f.cylinder===c)))return null;
++ const degree=new Map();
++ for(const s of edge.segments)for(const v of s.ends)degree.set(v,(degree.get(v)||0)+1);
++ const ends=[...degree.keys()].filter(v=>degree.get(v)===1);
++ return ends.length===2?{edge,flat,wall,c,ends,arc:slope>.5}:null
++}
++function bevelNotch(parts,{edge,flat,wall,c,ends,arc},width,source=parts,fillet=false){
++ const level=samePlane(flat);
++ const invalid='この幅では他の辺や穴に届きます。面取り幅を小さくしてください。';
++ if(isReentrantEdge(source,edge,flat,wall))throw Error('内側にくぼんだ辺は面取りできません。');
++ const count=c.normals.length,step=2*Math.PI/count,span=2*c.radius*Math.sin(step/2);
++ const facet=i=>c.normals[(i%count+count)%count];
++ // Follow the outline of the flat face past each end of the edge. At an outer
++ // corner the solid lies behind all of those planes. At an inner corner the
++ // open space is the union of their front sides, with one cutter per plane.
++ function endLimit(node,outward){
++  const planes=[];
++  let at=node,previous=null,inner=null,travel=0;
++  while(travel<3*width&&planes.length<40){
++   const next=at.links.filter(s=>s!==previous&&s.edge!==edge&&s.ends[0]!==s.ends[1]&&s.faces.length===2&&s.faces.some(level)&&!s.faces.every(level));
++   if(next.length!==1)break;
++   const seg=next[0],g=seg.faces.find(f=>!level(f)),far=seg.ends.find(v=>v!==at);
++   if(g.cylinder===c)break;
++   const reentrant=!!isReentrantEdge(source,{segments:[seg]},...seg.faces);
++   inner??=reentrant;
++   if(inner!==reentrant)break;
++   // Stop where the outline turns the other way.
++   const last=planes.at(-1);
++   if(last&&dp(sub(far.v,last.o),last.g)>1e-6)break;
++   if(!last||dp(last.g,g.n)<1-1e-9)planes.push({g:g.n,n:inner?mul(g.n,-1):g.n,o:at.v});
++   travel+=len(sub(far.v,at.v));previous=seg;at=far
++  }
++  if(!planes.length)return {inner:true,planes:[{n:outward,o:node.v}]};
++  // A shallow plane past an outer corner needs no cut. Only air lies beyond.
++  return {inner,planes:inner?planes:planes.filter(p=>dp(p.n,outward)>.5)}
++ }
++ const clear=(p,{inner,planes})=>{
++  const behind=q=>dp(sub(p,q.o),q.n)<-1e-5;
++  return inner?planes.some(behind):planes.every(behind)
++ };
++ // Each section runs flat -> wall along the new surface, then back outside.
++ // The outer side has a matching point for every point on the surface.
++ const wallPoint=row=>row.length/2-1;
++ function section(corner,profile,normal,curve=[profile[0],profile.at(-1)]){
++  const a=curve[0],b=curve.at(-1),n0=vec(sub(b,a),normal),n=unit(dp(n0,sub(corner,a))<0?mul(n0,-1):n0);
++  const lift=1.05*Math.max(...[corner,...profile].map(p=>dp(sub(p,a),n))),last=curve.length-1;
++  const outer=curve.map((_,k)=>add(add(a,mul(sub(b,a),k/last)),mul(n,lift)));
++  return [...curve,...outer.reverse()]
++ }
++ // Sample the arc between two contact normals around the ball center.
++ function ball(center,from,to){
++  const angle=Math.acos(Math.max(-1,Math.min(1,dp(from,to))));
++  if(angle<.05||angle>Math.PI-.05)throw Error(invalid);
++  const steps=Math.max(3,Math.ceil(angle*18/Math.PI-1e-6));
++  return Array.from({length:steps+1},(_,k)=>add(center,mul(add(mul(from,Math.sin(angle*(1-k/steps))),mul(to,Math.sin(angle*k/steps))),width/Math.sin(angle))))
++ }
++ // Remove everything beyond a plane with a box that covers the cutter.
++ function trimTool(tool,{n,o}){
++  if(!tool.length)return tool;
++  const start=tool[0].v[0],size=2*Math.max(...tool.flatMap(p=>p.v.map(v=>len(sub(v,start)))))+1;
++  if(tool.every(p=>p.v.every(v=>dp(sub(v,o),n)<=eps)))return tool;
++  if(tool.every(p=>p.v.every(v=>dp(sub(v,o),n)>=-eps)))return [];
++  const f=frame(n,o),middle=uv(f,start);
++  return subtract(tool,prism(f,[[-size,-size],[size,-size],[size,size],[-size,size]].map(q=>add(q,middle)),0,2*size))
++ }
++ function cutters(rows,limits){
++  const tool=[],m=wallPoint(rows[0]);
++  function push(v,toward,extra={}){
++   let n=unit(vec(sub(v[1],v[0]),sub(v[2],v[0])));
++   if(dp(n,toward)<0){n=mul(n,-1);v=v.slice().reverse()}
++   tool.push({v,face:{...frame(n,v[0]),...extra}})
++  }
++  for(let i=1;i<rows.length;i++){
++   const p=rows[i-1],q=rows[i],size=p.length;
++   const out=unit(sub(p[size-1],p[0])),across=unit(sub(p[m],p[0]));
++   for(let k=0;k<size;k++){
++    const j=(k+1)%size,toward=k<m?mul(out,-1):k===m?across:k===size-1?mul(across,-1):out;
++    push([p[k],p[j],q[j],q[k]],toward,k<m?{round:arc||fillet,fillet}:{})
++   }
++  }
++  for(const [row,next] of [[rows[0],rows[1]],[rows.at(-1),rows.at(-2)]])for(let k=0;k<m;k++)
++   push([row[k],row[k+1],row[row.length-2-k],row[row.length-1-k]],sub(row[0],next[0]));
++  let solids=[tool];
++  for(const {inner,planes} of limits)solids=inner?
++   solids.flatMap(t=>planes.map(p=>trimTool(t,p))):solids.map(t=>planes.reduce(trimTool,t));
++  return solids.filter(t=>t.length)
++ }
++ const supports=(p,match)=>source.some(({face:f,v})=>match(f)&&Math.abs(dp(f.n,sub(p,v[0])))<1e-5&&
++  v.every((a,i)=>{const d=sub(v[(i+1)%v.length],a);return len(d)<eps||dp(vec(f.n,unit(d)),sub(p,a))>=-1e-5}));
++ const check=row=>{if(!supports(row[0],level)||!supports(row[wallPoint(row)],f=>f.cylinder===c))throw Error(invalid)};
++ const inside=(row,limits)=>limits.every(l=>clear(row[0],l)&&clear(row[wallPoint(row)],l));
++ const tools=[];
++ if(arc){
++  const first=c.normals[0],up=unit(vec(c.axis,first)),into=mul(flat.n,-1);
++  const position=(p,last)=>{
++   const d=sub(p,c.o);
++   let i=Math.round(Math.atan2(dp(d,up),dp(d,first))/step);
++   if(last!=null)i+=count*Math.round((last-i)/count);
++   return i+dp(d,vec(c.axis,facet(i)))/span
++  };
++  const path=[ends[0]];
++  for(let used=new Set();path.at(-1)!==ends[1];){
++   const seg=edge.segments.find(s=>!used.has(s)&&s.ends.includes(path.at(-1)));
++   if(!seg)throw Error(invalid);
++   used.add(seg);path.push(seg.ends.find(v=>v!==path.at(-1))||path.at(-1))
++  }
++  const places=[];
++  for(const v of path)places.push(position(v.v,places.at(-1)));
++  if(places[0]>places.at(-1)){places.reverse();path.reverse()}
++  const lo=places[0],hi=places.at(-1),height=dp(c.axis,sub(path[0].v,c.o)),center=add(c.o,mul(c.axis,height));
++  if(width>=c.radius)throw Error(invalid);
++  const tangent=x=>vec(c.axis,facet(Math.round(x)));
++  const limits=[endLimit(path[0],mul(tangent(lo),-1)),endLimit(path.at(-1),tangent(hi))];
++  const reach=Math.ceil(4*width/span)+1;
++  if(reach>count/4)throw Error(invalid);
++  const from=Math.floor(lo-.5)-reach,to=Math.ceil(hi-.5)+reach;
++  // Row i stands on the corner between facets i and i+1.
++  const make=i=>{
++   const radial=unit(add(facet(i),facet(i+1))),corner=add(center,mul(radial,c.radius));
++   const profile=[sub(corner,mul(radial,width)),add(corner,mul(into,width))];
++   return section(corner,profile,unit(vec(c.axis,radial)),fillet?ball(add(profile[0],mul(into,width)),flat.n,radial):undefined)
++  };
++  const rows=[];
++  for(let i=from;i<=to;i++)rows.push({i,row:make(i)});
++  const interior=rows.filter(({i})=>i+.5>lo+eps&&i+.5<hi-eps);
++  for(const {row} of interior)if(inside(row,limits))check(row);
++  const all=rows.map(r=>r.row);
++  if(interior.length){
++   // Cut each half against its own end only.
++   const k=rows.indexOf(interior[Math.floor(interior.length/2)]);
++   for(const [part,limit] of [[all.slice(0,k+1),limits[0]],[all.slice(k),limits[1]]]){
++    if(rows.some(({i,row})=>part.includes(row)&&i+.5>lo+reach&&i+.5<hi-reach&&!inside(row,[limit])))throw Error(invalid);
++    tools.push(...cutters(part,[limit]))
++   }
++  }else tools.push(...cutters(all,limits))
++ }else{
++  const [u,v]=ends.map(e=>e.v),d=unit(sub(v,u)),size=len(sub(v,u));
++  let inward=vec(flat.n,d);
++  if(dp(inward,wall.n)>0)inward=mul(inward,-1);
++  // Walk along the faceted wall, away from the flat face.
++  const radial=sub(sub(u,c.o),mul(c.axis,dp(c.axis,sub(u,c.o))));
++  const forward=dp(vec(c.axis,radial),flat.n)<0?1:-1;
++  const start=c.normals.reduce((best,n,i)=>dp(n,radial)>dp(c.normals[best],radial)+eps?i:best,0);
++  const options=[start,start+forward].filter(i=>Math.abs(dp(facet(i),radial)-c.radius*c.cos)<1e-5);
++  if(!options.length||width>=c.radius)throw Error(invalid);
++  const o=add(c.o,mul(c.axis,dp(c.axis,sub(u,c.o))));
++  let profile,curve;
++  if(fillet){
++   // Roll a ball under the flat face until it touches the faceted wall.
++   const place=x=>add(add(u,mul(inward,x)),mul(flat.n,-width));
++   const room=x=>{
++    let free=Infinity,normal;
++    for(const n of c.normals){const f=c.radius*c.cos-dp(n,sub(place(x),o));if(f<free){free=f;normal=n}}
++    return {free:free-width,normal}
++   };
++   // The middle of the chord is the roomiest place for the ball.
++   let lo=0,hi=-dp(sub(u,o),inward);
++   if(hi<=eps||room(hi).free<=0||room(0).free>0)throw Error(invalid);
++   for(let k=0;k<60;k++){const mid=(lo+hi)/2;if(room(mid).free<0)lo=mid;else hi=mid}
++   const {normal}=room(hi);
++   curve=ball(place(hi),flat.n,normal);profile=[curve[0],u,curve.at(-1)];
++   // Include the wall corners between the sharp edge and the contact line.
++   for(let i=options.at(-1),guard=0;dp(facet(i),normal)<1-1e-9;i+=forward){
++    if(++guard>count/2)throw Error(invalid);
++    profile.push(add(o,mul(unit(add(facet(i),facet(i+forward))),c.radius)))
++   }
++  }else{
++   profile=[add(u,mul(inward,width)),u];
++   let p=u,left=width;
++   for(let i=options.at(-1),guard=0;left>eps;i+=forward,guard++){
++    const n=facet(i),dir=mul(vec(c.axis,n),forward);
++    const room=span/2-dp(sub(p,add(o,mul(n,c.radius*c.cos))),dir),move=Math.min(left,room);
++    if(guard>count/2)throw Error(invalid);
++    if(move>eps){p=add(p,mul(dir,move));profile.push(p)}
++    left-=move
++   }
++  }
++  const limits=[endLimit(ends[0],mul(d,-1)),endLimit(ends[1],d)],base=section(u,profile,d,curve);
++  for(const t of [.02,.25,.5,.75,.98]){
++   const row=base.map(p=>add(p,mul(d,t*size)));
++   if(inside(row,limits))check(row)
++  }
++  const reach=4*width+1;
++  tools.push(...cutters([base.map(p=>sub(p,mul(d,reach))),base.map(p=>add(p,mul(d,size+reach)))],limits))
++ }
++ const before=parts,owner=flat.owner;
++ for(const tool of tools)parts=subtract(parts,tool);
++ if(parts===before)throw Error(invalid);
++ // Name the exposed pieces. A piece level with an existing face belongs to
++ // it, so an edge along both stays a single selectable edge.
++ const known=[...new Set(before.map(p=>p.face))].filter(f=>!f.round||f.fillet),joined=new Map(),band={};
++ parts=parts.map(p=>{
++  const f=p.face;
++  if(f.owner!=null)return p;
++  if(!joined.has(f)){
++   f.owner=owner;
++   if(f.fillet)f.band=band;
++   joined.set(f,!f.round&&known.find(k=>samePlane({...k,round:false})(f))||f)
++  }
++  return joined.get(f)===f?p:{...p,face:joined.get(f)}
++ });
++ checkBevelBoundary(parts,invalid);
++ return parts
++}
+ // A second bevel may also be applied at the seam between two round bands.
+@@ -7984,2 +8571,3 @@
+  if(borePair(edge)&&(!fillet||edge.segments.some(s=>s.ends.some(n=>n.corner))))return trimBoreSeams(parts,[edge],width,fillet);
++ if(crossSeam(edge))return (fillet?rollCrossSeam:bevelCrossSeam)(parts,edge,width);
+  if(fillet){
+@@ -10085,2 +10673,8 @@
+   if(handled)continue;
++  const notch=!capRim&&notchEdge(edge);
++  if(notch){
++   const owner=notch.flat.owner;
++   if(!groups.has(owner))groups.set(owner,[]);
++   groups.get(owner).push({notch});continue
++  }
+   const [a,b]=edge.segments[0].faces;
+@@ -10111,4 +10705,13 @@
+   }
++  for(const {notch} of operations)if(notch)parts=bevelNotch(parts,notch,width,source.filter(p=>p.face.owner===owner),fillet);
+   for(const {mouth} of operations)if(mouth)parts=finishOpenBore(parts,mouth,width,fillet);
+-  for(const {rim} of operations)if(rim)parts=bevelRim(parts,rim,width,selection,fillet);
++  for(const {rim} of operations)if(rim){
++   try{parts=bevelRim(parts,rim,width,selection,fillet)}
++   catch(err){
++    // YK: an outline made of several arcs is finished one arc at a time.
++    const arcs=capRim||err.constructor!==Error?[]:[...rim.edges].filter(e=>selection.has(e)).map(notchEdge);
++    if(!arcs.length||!arcs.every(Boolean))throw err;
++    for(const arc of arcs)parts=bevelNotch(parts,arc,width,source.filter(p=>p.face.owner===owner),fillet)
++   }
++  }
+   for(const {seam} of operations)if(seam)parts=bevelRoundSeam(parts,seam,width,fillet);
+@@ -10546,4 +11149,4 @@
+   bounds,partition,trim,prism,finishOpenBore,finishCrossMouth,
+-  outsideContact,bevelRim,bevelSingleBand,wallSection,rollingRimBand,trimRodEnd,
+-  bevelRoundSeam,borePair,trimBoreSeams,rollingFillet,insideBevel,insideReturns,
++  bevelRim,bevelSingleBand,wallSection,rollingRimBand,trimRodEnd,
++  bevelRoundSeam,borePair,trimBoreSeams,crossSeam,bevelCrossSeam,cutCrossSeam,settleSeam,cutRollSeam,rollCrossSeam,samePlane,notchEdge,bevelNotch,outsideContact,rollingFillet,insideBevel,insideReturns,
+   joinInsideReturn,localChamfer,unionShell,subtract,enters,weldCutVertices,
+@@ -10701,3 +11304,3 @@
+  }
+- const tangentArc=fillet&&!whole&&!capFace&&!corners&&[...selection].some(e=>!boreLine(e)&&!openBore(e)&&!borePair(e)&&e.segments.length>1&&e.segments[0].faces.some(f=>f.round)&&e.segments.some(s=>s.ends.some(p=>p.corner)));
++ const tangentArc=fillet&&!whole&&!capFace&&!corners&&[...selection].some(e=>!boreLine(e)&&!notchEdge(e)&&!openBore(e)&&!borePair(e)&&e.segments.length>1&&e.segments[0].faces.some(f=>f.round)&&e.segments.some(s=>s.ends.some(p=>p.corner)));
+  const caption=selection.size+(corners?' 頂点':capFace?' 辺':tangentArc?' 辺＋接線':' 辺');
+@@ -10734,2 +11337,4 @@
+     $('featureError').textContent+='穴同士の交線では、端や狭い部分で'+(fillet?'半径':'幅')+'を小さくします。';
++   if(!corners&&!fillet&&next.count&&[...selection].some(e=>!failedEdges.includes(e)&&crossSeam(e)&&e.segments.some(s=>s.ends.some(n=>n.corner))))
++    $('featureError').textContent+='途中で切れている交線では、端の幅を小さくします。';
+    $('applyFeature').disabled=!next.count
+@@ -14212,3 +14817,3 @@
+  return movePlane(x,y,({map,inverse,det},pane)=>{
+-  const raw=inverse(x,y),step=sketchGridStep(det),at={raw,step,free,pane,x,y};
++  const raw=inverse(x,y),step=snapPitch(),at={raw,step,free,pane,x,y};
+   const clip=sketchClipboard;
+@@ -14233,3 +14838,3 @@
+  if(at?.shift)return at.shift;
+- const step=at?.step||localGridPitch||grid;
++ const step=at?.step||snapPitch();
+  const delta=at?sub(at.raw,clip.center):add(clip.shift,[step,-step]);
+@@ -14465,2 +15070,31 @@
+ $('menuFit').onclick=()=>{closeBodyMenu();$('fit').click()};
++// One-click entry to the existing transform. Without a selection, wait for one body.
++let moveArmed=false;
++const moveBodyTool=$('moveBodyTool');
++function startBodyMove(ids){
++ moveArmed=false;
++ const members=expandBodies([...ids]);
++ picked.clear();pickKind='body';
++ for(const id of members)picked.add(id);
++ if(!pickModes.has('body')){pickModes.add('body');syncPickModes()}
++ pointed=over=null;rotationPane=1;tell();draw();
++ if(canRotate())$('menuRotate').onclick()
++}
++moveBodyTool.onclick=()=>{
++ moveBodyTool.blur();
++ if(moveArmed){moveArmed=false;hideDrawHint();draw();return}
++ const owners=new Set(stock.map(p=>p.face.owner)),ids=sectionTarget();
++ if(ids?.size)startBodyMove(ids);
++ else if(expandBodies([owners.values().next().value]).length===owners.size)startBodyMove(owners);
++ else{moveArmed=true;draw();showDrawHint('動かすボディをクリックしてください。')}
++};
++window.addEventListener('keydown',e=>{
++ if(e.key==='Escape'&&moveArmed){moveArmed=false;draw()}
++},true);
++function syncMoveTool(){
++ const ready=stage==='body'&&stock.length&&!anim&&!bodyChoice&&!measuring&&!faceTilt&&!loft&&!sweepSession&&!edgePreview&&!faceOperation;
++ if(!ready)moveArmed=false;
++ moveBodyTool.disabled=!ready||rotationOpen();
++ moveBodyTool.setAttribute('aria-pressed',String(moveArmed||rotationOpen()))
++}
+ $('menuDelete').onclick=()=>{
+@@ -14526,3 +15160,20 @@
+ let gridKey=false,shiftLock=false,touchLock=false,touchFree=false,lockMode='';
+-const gridBypass=()=>gridKey||touchFree;
++// YK: the drawing unit is chosen by the user and does not follow the zoom.
++const snapUnitKey='JKCAD-YK.snapUnit';
++let snapUnit=1;
++try{
++ const saved=localStorage.getItem(snapUnitKey);
++ if(['0','0.1','1','5'].includes(saved))snapUnit=Number(saved)
++}catch{}
++function syncSnapUnit(){
++ for(const b of $('snapUnit').querySelectorAll('button'))b.setAttribute('aria-pressed',String(Number(b.dataset.snap)===snapUnit))
++}
++for(const b of $('snapUnit').querySelectorAll('button'))b.onclick=()=>{
++ snapUnit=Number(b.dataset.snap);syncSnapUnit();b.blur();
++ try{localStorage.setItem(snapUnitKey,String(snapUnit))}catch{}
++ hover=snapHint=null;draw()
++};
++syncSnapUnit();
++const snapPitch=()=>snapUnit||grid;
++const gridBypass=()=>gridKey||touchFree||!snapUnit&&!!(sketch()||choosingSpinAxis()||sweepSession);
+ const shapeLocked=()=>shiftLock||touchLock;
+@@ -15908,2 +16559,8 @@
+ function pickSurface(x,y,additive=false){
++ if(moveArmed){
++  const id=stage==='body'?faceAt(x,y)?.owner:null;
++  if(id!=null){pickPane=four?paneAt(x,y)?.i??1:1;startBodyMove([id])}
++  else showDrawHint('動かすボディをクリックしてください。Escで取り消せます。');
++  return
++ }
+  if(bodyChoice){
+@@ -17311,3 +17968,3 @@
+ function moveGrid(v,det){
+- const step=sketchGridStep(det);
++ const step=snapPitch();
+  return v.map(n=>+(Math.round(n/step)*step).toFixed(5))
+@@ -18010,3 +18667,3 @@
+  for(const [a,b] of model.lines)edgeAt(a,b);
+- if(hit?.edge&&!skipGrid)hit.v=edgeGridPoint(hit.v,hit.edge,sketchGridStep(sketchMap().det))||hit.v;
++ if(hit?.edge&&!skipGrid)hit.v=edgeGridPoint(hit.v,hit.edge,snapPitch())||hit.v;
+  return hit
+@@ -18068,3 +18725,3 @@
+   if(free)return inverse(x,y);
+-  return inverse(x,y).map(v=>+(Math.round(v/grid)*grid).toFixed(5))
++  return inverse(x,y).map(v=>+(Math.round(v/snapPitch())*snapPitch()).toFixed(5))
+  }
+@@ -18173,3 +18830,3 @@
+  if(name==='水平・垂直')result=axisPoint(a,v);
+- else if(name==='向き固定')result=[a[0],a[1]+(gridBypass()?Math.hypot(dx,dy):Math.round(Math.hypot(dx,dy)/grid)*grid)];
++ else if(name==='向き固定')result=[a[0],a[1]+(gridBypass()?Math.hypot(dx,dy):Math.round(Math.hypot(dx,dy)/snapPitch())*snapPitch())];
+  else result=add(a,[(dx<0?-1:1)*side,(dy<0?-1:1)*side]);
+@@ -18370,3 +19027,3 @@
+  const i=Math.min(Math.floor(nearest.at),closed?q.length-1:q.length-2);
+- const target=anchor||edgeGridPoint(foot,[q[i],q[(i+1)%q.length]],sketchGridStep(sketchMap().det))||foot;
++ const target=anchor||edgeGridPoint(foot,[q[i],q[(i+1)%q.length]],snapPitch())||foot;
+  return perimeterHit(q,map,map(target),0,closed)
+@@ -18704,3 +19361,3 @@
+   const cancel='　右クリックで取消';
+-  return '次のクリックで確定　方眼 '+grid+' mm'+cancel
++  return '次のクリックで確定　クリップ '+(snapUnit?snapUnit+' mm':'なし')+cancel
+  }
+@@ -18709,3 +19366,3 @@
+  if(lineRegions().length)return face?'直線で囲んだ面を引き上げ・穴あけ切断ができます':'直線で囲んだ面を引き上げできます';
+- return '方眼 '+grid+' mm　左クリックで作図　右クリックまたはOption / Alt＋クリックで編集　スペースで方眼のみ解除'
++ return 'クリップ '+(snapUnit?snapUnit+' mm':'なし')+'　左クリックで作図　右クリックまたはOption / Alt＋クリックで編集　スペースで方眼のみ解除'
+ }
+@@ -18811,3 +19468,3 @@
+  const raw=inverse(...cursor);
+- const target=hit?.v||(free?raw:raw.map(n=>+(Math.round(n/grid)*grid).toFixed(5)));
++ const target=hit?.v||(free?raw:raw.map(n=>+(Math.round(n/snapPitch())*snapPitch()).toFixed(5)));
+  const local=sub(turned(target,mid,-sketchAngle),mid);
+@@ -19365,3 +20022,3 @@
+  if(sketch())syncCurveJoints();
+- syncSelector();syncInterference();syncBodyList();syncGround();syncSection();syncPlaneStatus();
++ syncSelector();syncInterference();syncBodyList();syncGround();syncSection();syncMoveTool();syncPlaneStatus();
+  dimensionLines.length=dimensionObstacles.length=0;textFrames.length=0;rotateLetters.hidden=true;
+@@ -20205,2 +20862,4 @@
+ let sectionPlacement=null,sectionGuide=null;
++// The offset is always measured from the last explicitly placed plane.
++let planeBase=null,planeOffset=0,offsettingPlane=false;
+ let sectionOn=false,sectionSketch=null,sectionValues=sectionDefault.slice(),sectionFrame=plane,sectionCache=null;
+@@ -20251,3 +20910,3 @@
+ };
+-$('controls').append(sectionToggle);
++$('controls').append(sectionToggle,$('moveBodyTool'));
+ installPopupDrag(sectionPanel,$('sectionTitle'));
+@@ -20291,4 +20950,23 @@
+  if(!fromField)sectionInputs.forEach((el,i)=>el.value=String(values[i]));
++ if(!offsettingPlane){planeBase={values,orientation};planeOffset=0;$('planeOffset').value='0'}
+  sectionCache=null;sectionHint.classList.remove('error')
+ }
++// Move along the plane normal. Rebuild from the base so repeated edits never drift.
++function offsetPlane(distance,editing=false){
++ const base=planeBase,aligned=sectionGuide?.frame===sectionFrame;
++ const [x,z,minusY]=unit(rotatePoint(base.orientation,Z));
++ const moved=[x,-minusY,z].map((n,i)=>+(base.values[i]+n*distance).toFixed(9));
++ offsettingPlane=true;
++ try{setSection([...moved,...base.values.slice(3)],false,base.orientation)}
++ finally{offsettingPlane=false}
++ planeOffset=distance;
++ if(aligned)sectionGuide.frame=sectionFrame;
++ if(!editing)$('planeOffset').value=String(distance)
++}
++$('planeOffset').oninput=()=>{
++ if($('planeOffset').validity.valid)offsetPlane($('planeOffset').valueAsNumber,true);
++ draw()
++};
++$('planeOffset').onfocus=()=>$('planeOffset').select();
++$('planeOffset').onblur=()=>{if(!$('planeOffset').validity.valid){$('planeOffset').value=String(planeOffset);draw()}};
+ for(const [i,key] of ['X','Y','Z'].entries()){
+@@ -20321,6 +20999,37 @@
+  if(pickKind==='edge'&&picked.size===1||pickKind==='vertex'&&picked.size===3||pickKind==='reference')return [...picked];
++ if(pickKind==='face'&&picked.size===1){
++  const [f]=picked;
++  if(!f.round||f.cylinder)return [f]
++ }
+  return []
+ }
++// Turn about world X, then Y, so that the local Z axis points along the normal.
++function planeAngles(normal){
++ const [x,z,minusY]=normal,rad=180/Math.PI;
++ const flat=Math.hypot(x,z)<1e-9;
++ return [-Math.asin(Math.max(-1,Math.min(1,-minusY)))*rad,flat?0:Math.atan2(x,z)*rad,0].map(a=>+a.toFixed(10)||0)
++}
++function facePlaneGuide(f,refs){
++ const patches=stock.filter(p=>p.face===f);
++ if(!patches.length)return null;
++ const points=patches.flatMap(p=>p.v),base=frame(f.n,f.o);
++ const box=bounds(points.map(v=>uv(base,v)));
++ return {refs,plane:true,straight:false,mid:at(base,box.mid),angles:planeAngles(f.n),extent:len(box.size)}
++}
++// One free angle remains: where the plane touches around the cylinder.
++function tangentPlaneGuide(f,refs){
++ const c=f.cylinder,ref=assemblyAxes(stock.filter(p=>p.face.owner===f.owner)).find(a=>a.cylinder===c);
++ if(!ref)return null;
++ let axis=c.axis;
++ // Measure angles from +X toward +Y on upright cylinders, regardless of the extrusion direction.
++ if(axis[1]< -1e-9)axis=mul(axis,-1);
++ let ring=frame(axis);
++ if(Math.abs(axis[1])<1e-9&&(Math.abs(ring.u[0])>1e-9?ring.u[0]<0:dp(ring.u,Y)<0))ring=frame(mul(axis,-1));
++ const out=sub(f.o,c.o);
++ const start=Math.round(Math.atan2(dp(out,ring.v),dp(out,ring.u))*36/Math.PI)*5;
++ return {refs,straight:true,tangent:{center:ref.p,radius:c.radius,u:ring.u,v:ring.v},start:start<=-180?180:start,extent:Math.max(2*c.radius,len(sub(...ref.line)))}
++}
+ function referencePlaneGuide(refs){
+  if(!refs.length)return null;
++ if(pickKind==='face')return refs[0].cylinder?tangentPlaneGuide(refs[0],refs):facePlaneGuide(refs[0],refs);
+  const edge=refs.find(a=>a.segments),points=refs.filter(a=>a.v).map(a=>a.v);
+@@ -20359,8 +21068,13 @@
+ const edgeAngle=$('edgePlaneAngle'),edgeSlider=$('edgePlaneSlider');
+-function applyEdgePlane(degrees=0,editing=false){
++function applyEdgePlane(degrees=sectionGuide?.start??0,editing=false,distance=0){
+  const guide=sectionGuide;
+  if(!guide||guide.error)return;
++ const c=guide.tangent;
++ if(c){
++  const a=degrees*Math.PI/180,out=add(mul(c.u,Math.cos(a)),mul(c.v,Math.sin(a)));
++  guide.mid=add(c.center,mul(out,c.radius)).map(v=>+v.toFixed(9));guide.angles=planeAngles(out)
++ }
+  const [x,z,minusY]=guide.mid,angles=guide.angles.slice();
+  // Rebuild from the original edge to avoid drift after repeated slider moves.
+- angles[0]+=degrees;
++ if(!c)angles[0]+=degrees;
+  const pose=angles.reduce((q,d,i)=>sectionTurnPose(q,i,d),identityPose);
+@@ -20369,7 +21083,8 @@
+  if(!editing)edgeAngle.value=degrees;
+- edgeSlider.value=degrees
++ edgeSlider.value=degrees;
++ if(distance)offsetPlane(distance)
+ }
+-edgeSlider.oninput=()=>{applyEdgePlane(edgeSlider.valueAsNumber);draw()};
++edgeSlider.oninput=()=>{applyEdgePlane(edgeSlider.valueAsNumber,false,planeOffset);draw()};
+ edgeAngle.oninput=()=>{
+- if(edgeAngle.validity.valid)applyEdgePlane(edgeAngle.valueAsNumber,true);
++ if(edgeAngle.validity.valid)applyEdgePlane(edgeAngle.valueAsNumber,true,planeOffset);
+  draw()
+@@ -20387,3 +21102,3 @@
+  if(b.dataset.base==='1')resetSectionPlane();
+- else setSection([...sectionValues.slice(0,3),...baseAngles[b.dataset.base]],false,basePose(b.dataset.base));
++ else setSection([...planeBase.values.slice(0,3),...baseAngles[b.dataset.base]],false,basePose(b.dataset.base));
+  draw()
+@@ -20402,3 +21117,3 @@
+ }
+-sectionToggle.title='辺1本、辺1本と1点、または3点を選択。CTRL＋クリックで追加・解除。直線の中央をCTRL＋クリックで中点を選択。';
++sectionToggle.title='平らな面1つ（オフセット平面）、円柱の側面1つ（接平面）、辺1本、辺1本と1点、または3点を選択。CTRL＋クリックで追加・解除。直線の中央をCTRL＋クリックで中点を選択。';
+ sectionToggle.onclick=$('sectionClose').onclick=toggleSection;
+@@ -20489,5 +21204,7 @@
+  $('edgePlane').hidden=!aligned||!sectionGuide.straight;
++ $('edgePlaneLabel').textContent=sectionGuide?.tangent?'接する位置':'辺を軸に回転';
++ edgeSlider.setAttribute('aria-label',sectionGuide?.tangent?'円柱に接する位置（度）':'選択辺を軸に回転（度）');
+  $('restoreEdgePlane').hidden=!sectionGuide||!!sectionGuide.error||aligned;
+  sectionInputs.forEach((el,i)=>el.classList.toggle('rotating',!!drag?.section&&i===drag.handle.i+(drag.handle.points?3:0)));
+- const {crossing}=sectionPreview(),valid=sectionInputs.every(el=>el.validity.valid)&&($('edgePlane').hidden||edgeAngle.validity.valid);
++ const {crossing}=sectionPreview(),valid=sectionInputs.every(el=>el.validity.valid)&&($('edgePlane').hidden||edgeAngle.validity.valid)&&$('planeOffset').validity.valid;
+  $('sectionCut').disabled=!valid||!crossing.length;
+@@ -20498,4 +21215,4 @@
+  if(!sectionHint.classList.contains('error')){
+-  const hint=!valid?(!$('edgePlane').hidden&&!edgeAngle.validity.valid?'辺の回転角は±180°以内です。':'位置は±100000 mm、回転は±360°の範囲です。'):
+-   sectionGuide?.error||(aligned&&!sectionGuide.straight?
++  const hint=!valid?(!$('edgePlane').hidden&&!edgeAngle.validity.valid?(sectionGuide.tangent?'接する位置は±180°以内です。':'辺の回転角は±180°以内です。'):'位置とオフセットは±100000 mm、回転は±360°の範囲です。'):
++   sectionGuide?.error||(aligned&&sectionGuide.tangent?'円柱に接する平面です。':aligned&&sectionGuide.plane?'選択した面が基準です。オフセットで面から離せます。':aligned&&!sectionGuide.straight?
+     (refs.length===3?'選択した3点を通る平面です。':refs.length===2?'選択した辺と点を含む平面です。':'選択した曲線を含む平面です。'):
+@@ -21302,3 +22019,3 @@
+  try{
+-  const open=indexedDB.open('JKCAD-Recovery',1);
++  const open=indexedDB.open('JKCAD-Mod-Recovery',1);
+   open.onupgradeneeded=()=>open.result.createObjectStore('latest');
